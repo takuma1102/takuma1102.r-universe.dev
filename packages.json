@@ -10,6 +10,10 @@
   {
     "package": "ssBartik",
     "url": "https://github.com/takuma1102/ssBartik"
+  },
+  {
+    "package": "gmmcompare",
+    "url": "https://github.com/takuma1102/gmmcompare"
   }
 ]
 
